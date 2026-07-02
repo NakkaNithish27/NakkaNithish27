@@ -1,10 +1,10 @@
-# Hi there 👋 I'm Nithish
+# 👋 Hi there, I'm Nithish
 
-## 🚀 Aspiring DevOps Engineer
+## Building Production-Ready DevOps Skills
 
-I'm building my career in **DevOps Engineering** by mastering Linux, Cloud, CI/CD, Infrastructure as Code, Containerization, and Kubernetes through hands-on learning and production-style projects.
+I'm building my career in DevOps Engineering through hands-on projects focused on Linux, Cloud, CI/CD, Infrastructure as Code, Containerization, and Kubernetes.
 
-Rather than simply completing courses, my goal is to build real-world solutions, document my journey, and develop the skills required to become a production-ready DevOps Engineer.
+I enjoy solving infrastructure and automation challenges while continuously improving my engineering skills through practical experience.
 
 ---
 
